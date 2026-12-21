@@ -518,7 +518,8 @@ function render(query, filter) {
     return;
   }
 
-  const display = results.slice(0, 200);
+  //const display = results.slice(0, 200);
+  const display = results;
   container.innerHTML = display.map(e => `
     <div class="emoji-card" data-emoji="${e.emoji}" title="${e.description}&#10;${e.code_point}&#10;${e.group} › ${e.subgroup}">
       <div class="emoji-glyph">${e.emoji}</div>
